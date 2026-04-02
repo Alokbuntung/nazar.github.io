@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Resume - Dyari Nazar Anshary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&amp;display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .resume-container {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 0;
+        }
+
+        .sidebar {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+        }
+
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+
+        .sidebar-section h3 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        .sidebar-section p {
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+
+        .main-content {
+            padding: 30px;
+        }
+
+        .main-section {
+            margin-bottom: 30px;
+        }
+
+        .main-section h2 {
+            font-size: 1.8em;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .main-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 180px;
+            height: 3px;
+            background: #3498db;
+        }
+
+        .skill-item {
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .skill-item:hover {
+            background: #3498db;
+            color: white;
+            transform: translateX(5px);
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            .header {
+                padding: 30px 20px;
+            }
+            .header img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+
+        @media print {
+            body { padding: 0; background: white; }
+            .resume-container { box-shadow: none; max-width: none; }
+        }
+
+        .page-size-a4 {
+            width: 210mm;
+            height: 297mm;
+        }
+
+        body.page-size-a4 {
+            width: 100%;              
+            height: auto;                
+            display: flex;
+            justify-content: center;  
+            align-items: flex-start;  
+        }
+
+    </style>
+</head>
+<body class="page-size-a4">
+    <div class="resume-container">
+        <!-- Header -->
+        <div class="header">
+            <img src="https://i.pinimg.com/736x/63/c6/8c/63c68cd5958fd28f6f57d4db2843eea4.jpg" alt="Foto Profil Hengker Wibutzy">
+            <h1>NAZAR</h1>
+            <p>Personal Resume</p>
+        </div>
+
+        <div class="content">
+
+            <!-- Basic info -->
+            <div class="sidebar">
+                <div class="sidebar-section">
+                    <h3>Informasi Pribadi</h3>
+                    <p><strong>Nama:</strong> Dyari Nazar Anshary</p>
+                    <p><strong>Lahir:</strong> Bandung, 22-02-2009</p>
+                    <p><strong>Jenis Kelamin:</strong> Laki-laki</p>
+                    <p><strong>Nationality:</strong> Indonesia</p>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>Kontak</h3>
+                    <p><strong>Email:</strong> Dyarinazaranshary@gmail.com</p>
+                    <p><strong>Telepon:</strong> 0896-3687-3210</p>
+                    <p><strong>Alamat:</strong> Jl. Kebun Veteran, Nusa Indah, Ratu Agung, Kota Bengkulu</p>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="main-content">
+                <div class="main-section">
+                    <h2>Tentang Saya</h2>
+                    <p>Saya adalah seorang programmer pemula yang masih bersekolah</p>
+                </div>
+
+                <div class="main-section">
+                    <h2>Pendidikan</h2>
+                    <div class="skill-item">
+                        <strong>SMKN 1 Kota Bengkulu</strong> 2024 - sekarang
+                    </div>
+                </div>
+
+                <div class="main-section">
+                    <h2>Keterampilan</h2>
+                    <div class="skill-item">Ngoding</div>
+                    <div class="skill-item">Kerja Tim</div>
+                    <div class="skill-item">Problem Solving</div>
+                    <div class="skill-item">menguasai semua skill</div>
+                    <div class="skill-item">meretas satelit dan situs nasa</div>
+                </div>
+
+                <div class="main-section">
+                    <h2>Pengalaman</h2>
+                    <p>Belum ada pengalaman profesional. Baru pernah mengerjakan projek membuat aplikasi/game dari guru</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
